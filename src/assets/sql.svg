@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="dbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#22D3EE" />
+      <stop offset="100%" stopColor="#0284C7" />
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="#0F172A" stroke="rgba(255,255,255,0.05)" strokeWidth="1" />
+  
+  <g transform="translate(0, 3)">
+    {/* Cylinder 3 (Bottom) */}
+    <path d="M30,56 C30,62 70,62 70,56 L70,66 C70,72 30,72 30,66 Z" fill="url(#dbGrad)" opacity="0.8" />
+    <ellipse cx="50" cy="56" rx="20" ry="6" fill="#0C4A6E" stroke="#22D3EE" strokeWidth="1.5" />
+
+    {/* Cylinder 2 (Middle) */}
+    <path d="M30,36 C30,42 70,42 70,36 L70,46 C70,52 30,52 30,46 Z" fill="url(#dbGrad)" opacity="0.9" />
+    <ellipse cx="50" cy="36" rx="20" ry="6" fill="#0C4A6E" stroke="#22D3EE" strokeWidth="1.5" />
+
+    {/* Cylinder 1 (Top) */}
+    <path d="M30,16 C30,22 70,22 70,16 L70,26 C70,32 30,32 30,26 Z" fill="url(#dbGrad)" />
+    <ellipse cx="50" cy="16" rx="20" ry="6" fill="#0284C7" stroke="#22D3EE" strokeWidth="1.5" />
+    
+    {/* Text Overlay 'SQL' */}
+    <text x="50" y="47" font-family="'Courier New', monospace" font-weight="900" font-size="11" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.5" opacity="0.95">SQL</text>
+  </g>
+</svg>
